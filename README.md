@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @divijmuthu!
-- Interested in: Digital Signal Processing, Machine Learning, Performant Systems & Embedded Software...the full stack from Raw Hardware up to Models for Inference!
+- Interested in: Digital Signal Processing, Machine Learning, Performant Systems & Embedded Software (Full-Stack, I guess)
 - Student @ UC Berkeley EECS
 
 <!---
